@@ -45,6 +45,10 @@ You can explore the calculators without an account. Please reserve the callback 
 
 **Android distribution** • Google Play Protect blocked a sideloaded build during installation. The cause is unresolved. Use the web demo while this is investigated.
 
+[VirusTotal report for ShriRamJanki-1.0.15.apk](https://www.virustotal.com/gui/file/b213dfe489b1eff2dc0fbaff5bc359f77d6d70c68c179687b73c868efd78f00f) · 0 of 55 vendors flagged this file at the time of the scan. This result does not resolve the Play Protect warning.
+
+SHA-256 `b213dfe489b1eff2dc0fbaff5bc359f77d6d70c68c179687b73c868efd78f00f`
+
 ---
 
 **Developed by [Divyanand Pandey](https://github.com/Divyanand28)** · B.Tech Computer Science and Engineering, MMMUT Gorakhpur
